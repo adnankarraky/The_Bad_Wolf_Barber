@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Payment - The Bad Wolf Store</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">The Bad Wolf Store</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="basket.html">Basket</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+            </ul>
+            <button class="booking-btn">Shop Now</button>
+        </nav>
+    </header>
+
+    <section class="payment">
+        <h2>Checkout</h2>
+        <div class="checkout-content">
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="order-items">
+                    <p>No items in cart.</p>
+                </div>
+                <p class="total">Total: $<span id="checkout-total">0.00</span></p>
+            </div>
+            <form class="payment-form">
+                <h3>Payment Information</h3>
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Address" required>
+                <input type="text" placeholder="City" required>
+                <input type="text" placeholder="ZIP Code" required>
+                <input type="text" placeholder="Card Number" required>
+                <input type="text" placeholder="Expiration Date (MM/YY)" required>
+                <input type="text" placeholder="CVV" required>
+                <button type="submit">Complete Purchase</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 The Bad Wolf Store. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Products - The Bad Wolf Store</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">The Bad Wolf Store</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="basket.html">Basket</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+            </ul>
+            <button class="booking-btn">Shop Now</button>
+        </nav>
+    </header>
+
+    <section class="products">
+        <h2>Our Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?luxury-hair-oil" alt="Premium Hair Oil">
+                <h3>Premium Hair Oil</h3>
+                <p>Revitalize your hair with our nourishing oil blend.</p>
+                <p class="price">$29.99</p>
+                <button class="add-to-cart-btn" data-product="Premium Hair Oil" data-price="29.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Premium Hair Oil">Add to Wishlist</button>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?beard-oil" alt="Beard Oil">
+                <h3>Beard Oil</h3>
+                <p>Keep your beard soft and manageable with our premium oil.</p>
+                <p class="price">$19.99</p>
+                <button class="add-to-cart-btn" data-product="Beard Oil" data-price="19.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Beard Oil">Add to Wishlist</button>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?shaving-cream" alt="Luxury Shaving Cream">
+                <h3>Luxury Shaving Cream</h3>
+                <p>Smooth, rich cream for the perfect close shave.</p>
+                <p class="price">$15.99</p>
+                <button class="add-to-cart-btn" data-product="Luxury Shaving Cream" data-price="15.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Luxury Shaving Cream">Add to Wishlist</button>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?facial-moisturizer" alt="Facial Moisturizer">
+                <h3>Facial Moisturizer</h3>
+                <p>Hydrate and protect your skin with our advanced formula.</p>
+                <p class="price">$24.99</p>
+                <button class="add-to-cart-btn" data-product="Facial Moisturizer" data-price="24.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Facial Moisturizer">Add to Wishlist</button>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?hair-trimmer" alt="Professional Hair Trimmer">
+                <h3>Professional Hair Trimmer</h3>
+                <p>Precision trimming tool for professional results at home.</p>
+                <p class="price">$49.99</p>
+                <button class="add-to-cart-btn" data-product="Professional Hair Trimmer" data-price="49.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Professional Hair Trimmer">Add to Wishlist</button>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/random/400x300/?grooming-kit" alt="Complete Grooming Kit">
+                <h3>Complete Grooming Kit</h3>
+                <p>Everything you need for a full grooming routine.</p>
+                <p class="price">$89.99</p>
+                <button class="add-to-cart-btn" data-product="Complete Grooming Kit" data-price="89.99">Add to Cart</button>
+                <button class="wishlist-btn" data-product="Complete Grooming Kit">Add to Wishlist</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 The Bad Wolf Store. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
